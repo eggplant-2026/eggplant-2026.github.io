@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRAMATIC ART BAR EGGPLANT | A small art bar in Sannomiya, Kobe</title>
+<meta name="description" content="A small basement art bar in Sannomiya, Kobe. Some nights bring theatre, music or exhibitions; others are just for a quiet drink. A place to try out what you've always wanted to do.">
+<meta property="og:title" content="DRAMATIC ART BAR EGGPLANT">
+<meta property="og:description" content="A small basement art bar in Sannomiya, Kobe. Drop in, and meet art.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eggplant-2026.github.io/">
+<meta property="og:image" content="https://eggplant-2026.github.io/images/hero.jpg">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Shippori+Mincho:wght@400&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap">
+<style>
+body{margin:0;background:#F5F1EA}
+*{box-sizing:border-box}
+img{max-width:100%}
+a{color:#2E2B28}a:hover{color:#8A5A34}
+html{scroll-behavior:smooth}
+p,h1,h2,h3,li,dd,figcaption,a,span{word-break:auto-phrase;line-break:strict}
+h1,h2,h3{text-wrap:balance}
+p,dd,li{text-wrap:pretty}
+@keyframes eggspinA{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes eggspinB{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.spinA{animation:eggspinA 3.2s cubic-bezier(.45,.05,.2,1) .4s both}
+.spinB{animation:eggspinB 3.2s cubic-bezier(.45,.05,.2,1) both}
+@media (prefers-reduced-motion: reduce){.spinA,.spinB{animation:none}html{scroll-behavior:auto}}
+@media (max-width: 600px){
+section{padding-top:72px!important}
+.hero{padding-top:16px!important;gap:32px!important}
+.hero-text{padding-top:8px!important;gap:28px!important}
+.scroll-hint{display:none}
+.photo-row{padding-top:40px!important;gap:32px!important}
+.photo-row img{margin-left:0!important}
+.photo-col{margin-top:0!important;gap:32px!important}
+figure{margin-top:0!important}
+.access{padding-bottom:88px!important}
+.ev-meta{font-size:13.5px!important}
+.hero-pic{max-width:78%!important}
+.ev-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:32px 16px!important}
+.ev-grid h3{font-size:15px!important}
+.past-fig{flex:0 0 calc(50% - 12px)!important}
+.counter-img{max-width:86%!important;flex-basis:auto!important}
+.photo-row>img{width:62%!important}
+.photo-col img:first-child{width:84%!important;align-self:flex-end}
+.photo-col img:last-child{width:66%!important}
+.stage-img{max-width:62%!important}
+header{justify-content:center!important;text-align:center;padding-bottom:8px!important}
+header nav{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;width:100%}
+header nav>a,.navd summary{display:flex!important;align-items:center;justify-content:center;min-height:44px;padding:0!important;border:1px solid #CFC6B8;border-radius:999px;font-size:13.5px;letter-spacing:.12em}
+.navd{position:static!important}
+header nav{position:relative}
+.navd ul{position:absolute!important;left:0!important;right:0!important;top:calc(100% + 8px)!important;width:auto!important;text-align:left;box-shadow:0 8px 24px rgba(46,43,40,.12)}
+.hero-text{align-items:center!important;text-align:center}
+.hero-text p{margin-left:auto!important;margin-right:auto!important}
+.logo-wrap{align-items:center!important}
+.logo-credit{transform:translateX(6px)}
+.hero-pic{margin-right:auto!important}
+}
+li a>span:first-child,li>span:first-child{white-space:nowrap}
+.navd{position:relative}
+.kinds{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.kinds li{padding:4px 14px;border:1px solid #CFC6B8;border-radius:999px;font-size:13.5px;letter-spacing:.1em;color:#4A2C47;line-height:1.8}
+.navd summary{list-style:none;cursor:pointer;padding:10px 0}
+.navd summary::-webkit-details-marker{display:none}
+.navd summary::after{content:" ▾";font-size:10px}
+.navd[open] summary::after{content:" ▴"}
+.navd ul{position:absolute;right:0;top:100%;z-index:20;margin:0;padding:8px 0;list-style:none;background:#F5F1EA;border:1px solid #CFC6B8;width:min(300px,86vw);letter-spacing:.06em}
+.navd li a{display:block;padding:9px 18px;text-decoration:none;font-size:13.5px;line-height:1.6}
+.navd li a:hover{background:#EDE6DA}
+.navd .d{display:block;font-family:'Cormorant Garamond',serif;font-size:13.5px;color:#5F5851}
+.navd .all{border-top:1px solid #E2DACE;margin-top:6px;padding-top:6px}
+#logo,#logo-spin,#logo img{width:200px!important;height:200px!important}.logo-wrap{position:relative;width:200px}.logo-credit{position:absolute;left:calc(100% - 14px);bottom:30px;width:auto!important;margin:0!important;white-space:nowrap;text-align:left!important;transform:none!important}@media (max-width:600px){#logo,#logo-spin,#logo img{width:184px!important;height:184px!important}.logo-wrap{width:184px}.logo-credit{bottom:26px;left:calc(100% - 14px)}}[hidden]{display:none!important}
+.mn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 56px}
+.mn-k{margin:0 0 4px;font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.3em;color:#4A2C47;border-bottom:1px solid #4A2C47;padding-bottom:6px}
+.mn-h{margin:22px 0 4px;font-family:'Cormorant Garamond',serif;font-size:13.5px;letter-spacing:.3em;color:#5F5851}
+.nw{white-space:nowrap}
+.mn-list{margin:0;padding:0;list-style:none}
+.mn-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 16px;padding:8px 0;border-bottom:1px solid #E2DACE;font-size:14px;line-height:1.7}
+.mn-name{flex:1;min-width:0;white-space:normal!important}
+.mn-sub{flex-basis:100%;word-break:auto-phrase;text-wrap:pretty;display:block;font-size:13.5px;color:#5F5851;line-height:1.7;margin-top:2px}
+.mn-price{flex:none;font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.06em;white-space:nowrap}
+@media (max-width:360px){.pj{white-space:normal!important}}
+@media (max-width:360px){.ev-grid a{padding:0 12px!important;letter-spacing:0!important}}
+.ig-line{white-space:nowrap;font-size:min(13.5px,3.25vw);letter-spacing:0}
+.rt-note{margin:2px 0 0;font-size:13.5px;color:#5F5851;letter-spacing:.06em}
+.rt .mn-k{font-family:'Shippori Mincho',serif;font-size:18px;letter-spacing:.2em}
+.rt-terms{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 56px}
+.rt-terms div{display:flex;gap:16px;font-size:14px;line-height:1.8;padding-bottom:10px;border-bottom:1px solid #E2DACE}
+.rt,.rt-terms{align-self:stretch;width:100%}
+.rt-terms dt{flex:none;width:86px;white-space:nowrap;color:#5F5851;font-size:13.5px;letter-spacing:.12em}
+.rt-terms dd{margin:0;min-width:0}
+.nw{white-space:nowrap}
+</style>
+</head>
+<body><div style="font-family: 'Zen Kaku Gothic New', sans-serif; font-weight: 300; color: #3A3632; -webkit-text-stroke: 0.25px currentColor; background: #F5F1EA; line-height: 2; letter-spacing: 0.08em">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 40px">
+<a href="./" style="text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 15px; letter-spacing: 0.32em; line-height: 1.4">DRAMATIC ART BAR<br>EGGPLANT</a>
+<nav aria-label="Main menu" style="display: flex; flex-wrap: wrap; gap: 4px 32px; font-size: 14px; letter-spacing: 0.16em">
+<a href="#events" style="text-decoration: none; padding: 10px 0">Upcoming Events</a>
+<details class="navd"><summary>Past Events</summary><ul><li><a href="https://mskost.wixsite.com/website/%E8%A4%87%E8%A3%BD-%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A2%E3%82%BB%E3%83%8A%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E8%A9%B1%E3%81%A0vol-1" target="_blank" rel="noopener"><span class="d">2025.7</span>Kore wa Asena Mitaina Hanashi da vol.2</a></li><li><a href="https://mskost.wixsite.com/website/%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A2%E3%82%BB%E3%83%8A%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E8%A9%B1%E3%81%A0" target="_blank" rel="noopener"><span class="d">2024.11</span>Kore wa Asena Mitaina Hanashi da</a></li><li><a href="https://mskost.wixsite.com/website/%E6%9C%80%E9%AB%98%E7%A5%AD%E3%82%8A" target="_blank" rel="noopener"><span class="d">2024.9</span>Yunoa Presents: Saiko Matsuri</a></li><li><a href="https://mskost.wixsite.com/website/%E3%82%B7%E3%83%8A%E3%82%B8-%E3%81%97" target="_blank" rel="noopener"><span class="d">2024.9</span>Synergy</a></li><li><a href="https://mskost.wixsite.com/website/blank" target="_blank" rel="noopener"><span class="d">2024.5</span>Sleep with Carnival</a></li><li><a href="https://mskost.wixsite.com/website/contact-5" target="_blank" rel="noopener"><span class="d">2024.4</span>Sounds good</a></li><li class="all"><a href="https://mskost.wixsite.com/website/about-1" target="_blank" rel="noopener">All events 2024–2025 →</a></li></ul></details>
+<a href="#about" style="text-decoration: none; padding: 10px 0">About</a>
+<a href="#menu" style="text-decoration: none; padding: 10px 0">Menu</a>
+<a href="#rental" style="text-decoration: none; padding: 10px 0">Rental</a>
+<a href="#access" style="text-decoration: none; padding: 10px 0">Access</a>
+<a lang="ja" hreflang="ja" href="./" style="text-decoration: none; padding: 10px 0">日本語</a>
+</nav>
+</header>
+
+<section class="hero" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 0; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div class="hero-text" style="flex: 1 1 340px; padding-top: 120px; display: flex; flex-direction: column; gap: 40px">
+<div class="logo-wrap" style="display: flex; flex-direction: column; align-items: flex-start; gap: 2px">
+<button type="button" aria-label="EGGPLANT logo (tap to spin)" id="logo" style="width: 148px; height: 148px; padding: 0; border: 0; background: transparent; cursor: pointer">
+<span id="logo-spin" class="spinA" style="display: block; width: 148px; height: 148px">
+<img src="images/logo.png" alt="" style="display: block; width: 148px; height: 148px">
+</span>
+</button>
+<p class="logo-credit" style="margin: -14px 0 0; width: 160px; text-align: right; font-family: 'Cormorant Garamond', serif; font-size: 12px; letter-spacing: 0.12em; color: #5F5851">© 佐野広道</p>
+</div>
+<h1 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: clamp(28px, 7vw, 40px); line-height: 1.7; letter-spacing: 0.22em">Drop in,<br>and meet art.</h1>
+<p style="margin: 0; font-size: 15px; max-width: 360px">A small basement art bar in Sannomiya.<br>Most nights we're a café & bar,<br>with live music, theatre and takoyaki parties too.</p>
+</div>
+<div class="hero-pic" style="flex: 1 1 380px; max-width: 520px; margin-left: auto; display: flex; gap: 20px; align-items: flex-end">
+<p style="margin: 0; writing-mode: vertical-rl; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.4em; color: #5F5851">SANNOMIYA　B1F</p>
+<img src="images/hero.jpg" alt="Drinks on a lamp-lit wooden table beside a keyboard" style="flex: 1; min-width: 0; aspect-ratio: 2 / 3; object-fit: cover; display: block">
+</div>
+</section>
+
+<p class="scroll-hint" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 0; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.4em; color: #5F5851">Scroll ↓</p>
+
+<section id="events" style="max-width: 1200px; margin: 0 auto; padding: 160px 24px 0; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">01</p>
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 26px; letter-spacing: 0.2em">Events</h2>
+</div>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 28px; padding: 24px 28px; margin-bottom: 64px; background: #EDE6DA; border-radius: 4px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">Today</p>
+<p id="today-date" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 20px; letter-spacing: 0.16em"></p>
+<p id="today-text" style="margin: 0; font-size: 15px">Opening days and holidays are also posted on Instagram</p>
+</div>
+<p style="margin: 0 0 16px; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.4em; color: #5F5851">Coming up</p>
+<div class="ev-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px 24px; padding-top: 28px; border-top: 1px solid #CFC6B8">
+<article data-date="2026-12-11" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-gak.jpg" alt="Flyer: Gak's BIRTHDAY PARTY NIGHT!" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Fri, Dec 11</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">Gak's BIRTHDAY PARTY NIGHT!</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">Live music | UMO, Chameleon<br>Doors 19:00 / Start 20:00<br>¥3,000 + 1 drink (¥600)</p>
+</article>
+<article data-date="2026-12-12" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-takopa.jpg" alt="Flyer: Digital Detox × Takoyaki Party" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Sat, Dec 12</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">Digital Detox × Takoyaki Party</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">A night to put your phone away and stop searching for instant answers<br>Starts 19:00<br>¥500 + 1 drink</p>
+</article>
+<article data-date="2026-12-18" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-hohoho.jpg" alt="Flyer: HO HO HO! HAPPY X'mas LIVE" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Fri, Dec 18</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">HO HO HO! HAPPY X'mas LIVE</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">Live music | ANDY, Reita<br>Doors 19:00 / Start 20:00<br>Ticket ¥2,000 + 1 drink</p>
+</article>
+<article data-date="2026-12-20" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-gift.jpg" alt="Key visual for the play GIFT" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Sun, Dec 20</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">Play: GIFT</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">Two 15-minute stories about two couples from different generations (in Japanese)<br>Shows 15:00 / 17:00 / 19:00<br>¥1,500 (drink included)</p>
+<a href="https://script.google.com/macros/s/AKfycbyDkXIkIvpjZORVnmIGmxBAunfwHo8Jns2Slnh7OnLBk5eXrcaGQrvjrXM83V5kpTfBMg/exec?t=2b0db1889f43acd9" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin-top: 4px; padding: 0 16px; background: #4A2C47; color: #F5F1EA; border-radius: 999px; text-decoration: none; font-size: 13.5px; letter-spacing: 0.08em; white-space: nowrap">Book now <span aria-hidden="true">→</span></a>
+</article>
+<article data-date="2026-12-24" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-gakandy.jpg" alt="Flyer: Gak &amp; Andy Christmas Eve live" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Thu, Dec 24</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">Gak &amp; Andy ｜ CHRISTMAS EVE</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">Live music | Gak, Andy<br>Doors 19:00 / Start 20:00<br>¥2,400 + 1 drink</p>
+</article>
+<article data-date="2026-12-27" style="display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" src="images/ev-kabuki.jpg" alt="Flyer: EGGPLANT KABUKI NIGHT vol.1" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: contain; background: #EAE3D8; display: block">
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.2em">Sun, Dec 27</p>
+<h3 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 17px; letter-spacing: 0.08em; line-height: 1.6">EGGPLANT KABUKI NIGHT vol.1</h3>
+<p class="ev-meta" style="margin: 0; font-size: 13.5px; line-height: 1.8; color: #4E4842">A special night with kabuki<br>Doors 19:00 / Start 19:30<br>Ticket ¥1,500 + 1 drink</p>
+</article>
+</div>
+<div style="margin-top: 48px; padding: 24px 28px; background: #EDE6DA; border-radius: 4px; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 400">Contact</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.8">For event details or bookings, feel free to send us an Instagram DM or an email.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.instagram.com/eggplant_2026/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 28px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.12em">Instagram DM <span aria-hidden="true">→</span></a>
+<a href="mailto:eplant.2026@gmail.com?subject=%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%81%94%E4%BA%88%E7%B4%84" style="display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 28px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.12em">Email <span aria-hidden="true">→</span></a>
+</div>
+</div>
+<p style="margin: 72px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.4em; color: #5F5851">December schedule</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 14px; border-top: 1px solid #CFC6B8">
+<li data-date="2026-12-11" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Fri, Dec 11</span><span>Gak's BIRTHDAY PARTY NIGHT! | Live music</span></li>
+<li data-date="2026-12-12" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Sat, Dec 12</span><span>Digital Detox × Takoyaki Party</span></li>
+<li data-date="2026-12-17" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Thu, Dec 17</span><span>OPEN SERIFU (open script reading)</span></li>
+<li data-date="2026-12-18" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Fri, Dec 18</span><span>HO HO HO! HAPPY X'mas LIVE | ANDY &amp; Reita</span></li>
+<li data-date="2026-12-19" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Sat, Dec 19</span><span>SANTA SATAN | Kamishibai picture-story show</span></li>
+<li data-date="2026-12-20" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Sun, Dec 20</span><span>Play: GIFT　<a href="https://script.google.com/macros/s/AKfycbyDkXIkIvpjZORVnmIGmxBAunfwHo8Jns2Slnh7OnLBk5eXrcaGQrvjrXM83V5kpTfBMg/exec?t=2b0db1889f43acd9" target="_blank" rel="noopener" style="font-size: 13.5px; color: #4A2C47">Book now →</a></span></li>
+<li data-date="2026-12-24" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Thu, Dec 24</span><span>Gak &amp; Andy ｜ CHRISTMAS EVE LIVE</span></li>
+<li data-date="2026-12-25" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Fri, Dec 25</span><span>Rin | Live music</span></li>
+<li data-date="2026-12-26" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Sat, Dec 26</span><span>Sakuto | Live music</span></li>
+<li data-date="2026-12-27" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #E2DACE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Sun, Dec 27</span><span>EGGPLANT KABUKI NIGHT vol.1</span></li>
+<li data-date="2026-12-31" style="display: flex; flex-wrap: wrap; gap: 0 24px; padding: 10px 0; border-bottom: 1px solid #CFC6B8"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 132px">Thu, Dec 31</span><span>Kengo Adachi | Live music</span></li>
+</ul>
+<p style="margin: 24px 0 0; font-size: 14px">For the latest schedule, see <a href="https://www.instagram.com/eggplant_2026/">Instagram</a> and <a href="https://www.threads.com/@eggplant_2026">Threads</a> (@eggplant_2026).</p>
+<p style="margin: 112px 0 24px; padding-top: 32px; border-top: 1px solid #CFC6B8; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.4em; color: #5F5851">Past Events</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<figure class="past-fig" style="flex: 1 1 200px; margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="images/past-play.jpg" alt="Two actors performing across a table under a spotlight, with the audience" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><figcaption style="font-size: 13.5px; color: #5F5851">Theatre</figcaption></figure>
+<figure class="past-fig" style="flex: 1 1 200px; margin: 64px 0 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="images/past-live.jpg" alt="A singer with a guitar and an applauding audience" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><figcaption style="font-size: 13.5px; color: #5F5851">Music</figcaption></figure>
+<figure class="past-fig" style="flex: 1 1 200px; margin: 24px 0 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="images/past-exhibit.jpg" alt="Paintings on the wooden wall at the entrance, flowers on a small table" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><figcaption style="font-size: 13.5px; color: #5F5851">Exhibitions</figcaption></figure>
+<figure class="past-fig" style="flex: 1 1 200px; margin: 88px 0 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="images/past-matsuri.jpg" alt="A summer festival show under paper lanterns" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><figcaption style="font-size: 13.5px; color: #5F5851">Summer festival</figcaption></figure>
+</div>
+<p style="margin: 56px 0 8px; font-size: 14px; font-weight: 400">Events in 2024–2025 (before the bar opened)</p>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 14px; border-top: 1px solid #CFC6B8">
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/%E8%A4%87%E8%A3%BD-%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A2%E3%82%BB%E3%83%8A%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E8%A9%B1%E3%81%A0vol-1" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Sat, Jul 12, 2025</span><span style="flex: 1 1 220px">Kore wa Asena Mitaina Hanashi da vol.2<br><span style="font-size: 13.5px; color: #5F5851">Reading, dance & music | Acco Space μ, Osaka</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/%E3%81%93%E3%82%8C%E3%81%AF%E3%82%A2%E3%82%BB%E3%83%8A%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E8%A9%B1%E3%81%A0" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Sun, Nov 10, 2024</span><span style="flex: 1 1 220px">Kore wa Asena Mitaina Hanashi da<br><span style="font-size: 13.5px; color: #5F5851">Reading, dance & music | nagomi bar</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/%E6%9C%80%E9%AB%98%E7%A5%AD%E3%82%8A" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Sun, Sep 29, 2024</span><span style="flex: 1 1 220px">Yunoa Presents: Saiko Matsuri<br><span style="font-size: 13.5px; color: #5F5851">Live music & stalls | Café FAITH</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/%E3%82%B7%E3%83%8A%E3%82%B8-%E3%81%97" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Fri, Sep 27, 2024</span><span style="flex: 1 1 220px">Synergy<br><span style="font-size: 13.5px; color: #5F5851">Live, DJ & session | Otohatoba</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/blank" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Sun, May 26, 2024</span><span style="flex: 1 1 220px">Sleep with Carnival<br><span style="font-size: 13.5px; color: #5F5851">Live | Laguna, Shimokitazawa</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+<li style="border-bottom: 1px solid #E2DACE"><a href="https://mskost.wixsite.com/website/contact-5" target="_blank" rel="noopener" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 24px; padding: 12px 0; text-decoration: none"><span style="font-family: 'Cormorant Garamond', serif; font-size: 15px; width: 150px">Wed, Apr 24, 2024</span><span style="flex: 1 1 220px">Sounds good<br><span style="font-size: 13.5px; color: #5F5851">Live | sound bar Kakurenbo</span></span><span aria-hidden="true" style="color: #5F5851">→</span></a></li>
+</ul>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a href="https://mskost.wixsite.com/website/about-1" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">See events from 2024–2025 <span aria-hidden="true">→</span></a>
+<p style="margin: 0; font-size: 13.5px; color: #5F5851">Details of each event are on our previous website (Wix, in Japanese).</p>
+</div>
+</div>
+</section>
+
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 200px 24px 0; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-end">
+<img loading="lazy" class="counter-img" src="images/counter.jpg" alt="The wooden counter and a row of stools" style="flex: 1 1 420px; min-width: 0; max-width: 680px; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 20px; padding-bottom: 24px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">02</p>
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 26px; letter-spacing: 0.2em">About</h2>
+<p style="margin: 0; font-size: 15px">Most of the time, we're a café & bar<br>you can just drop into.<br>No need to know anything about art.<br>Just one drink at the counter is fine.</p>
+<p style="margin: 0; font-size: 15px">And on some days, all kinds of events.</p>
+<ul class="kinds" aria-label="Kinds of events we've held"><li>Live music</li><li>Theatre</li><li>Exhibitions</li><li>Bring-your-favourite-thing nights</li><li>Takoyaki parties</li></ul>
+<p style="margin: 0; font-size: 15px">It's a place where anyone<br>can try out what they've always wanted to do.</p>
+<a href="https://mskost.wixsite.com/website/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">Read the EGGPLANT story (Japanese) <span aria-hidden="true">→</span></a>
+</div>
+</section>
+
+<div class="photo-row" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 48px">
+<img loading="lazy" src="images/reading.jpg" alt="Someone reading by a lantern-lit table" style="flex: 0 1 340px; width: 340px; max-width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; margin-left: 6%">
+<div style="flex: 1 1 360px; min-width: 0; max-width: 600px; display: flex; flex-direction: column; gap: 72px; margin-top: 160px" class="photo-col">
+<img loading="lazy" src="images/boardgame.jpg" alt="People playing a board game around a table" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block">
+<img loading="lazy" src="images/takoyaki.jpg" alt="People making takoyaki around a table" style="width: 82%; align-self: flex-start; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+</div>
+</div>
+
+<section id="menu" style="max-width: 1200px; margin: 0 auto; padding: 200px 24px 0; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">03</p>
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 26px; letter-spacing: 0.2em">Menu</h2>
+<p style="margin: 12px 0 0; font-size: 15px">A drink,<br>and a moment to unwind.</p>
+</div>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div class="mn-grid">
+<div class="mn-col"><p class="mn-k">CAFE</p><p class="mn-h">COFFEE &amp; TEA</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Coffee (hot / iced)</span><span class="mn-price">550</span></li><li class="mn-row"><span class="mn-name">Café au lait (hot / iced)</span><span class="mn-price">600</span></li><li class="mn-row"><span class="mn-name">Caffè latte (hot / iced)</span><span class="mn-price">600</span></li><li class="mn-row"><span class="mn-name">Cappuccino</span><span class="mn-price">500</span></li><li class="mn-row"><span class="mn-name">Chocolate latte</span><span class="mn-price">650</span></li><li class="mn-row"><span class="mn-name">Caramel macchiato</span><span class="mn-price">650</span></li><li class="mn-row"><span class="mn-name">Tea (honey / Earl Grey)</span><span class="mn-price">500</span></li><li class="mn-row"><span class="mn-name">Yuzu tea</span><span class="mn-price">550</span></li></ul><p class="mn-h">SOFT DRINK</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Cola, ginger ale, orange, grapefruit, milk</span><span class="mn-price">500 each</span></li></ul><p class="mn-h">FOOD</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Shime set (light meal)</span><span class="mn-price">600</span><span class="mn-sub">Miso soup, rice, side dish & pickles</span></li></ul></div>
+<div class="mn-col"><p class="mn-k">BAR</p><p class="mn-h">COCKTAIL</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Cocktails</span><span class="mn-price">600 each</span><span class="mn-sub">With a gin, vodka, cassis, peach, Malibu, Campari, tequila, Kahlúa or rum base</span></li><li class="mn-row"><span class="mn-name">Original cocktails (weekends only)</span><span class="mn-price">900</span><span class="mn-sub">Kusushiki / Dried Flower / Oshita</span></li><li class="mn-row"><span class="mn-name">Short cocktails</span><span class="mn-price">800</span><span class="mn-sub">Blue Moon / Gulf Stream / Yume Ichiya</span></li></ul><p class="mn-h">WHISKY &amp; BRANDY</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Whisky & brandy</span><span class="mn-price">700〜1,100</span><span class="mn-sub"><span>Japan, </span><span>Ireland, </span><span>the USA, </span><span>Scotland, </span><span>England </span><span>and France</span></span></li></ul><p class="mn-h">WINE &amp; SHOCHU</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Shochu (barley / sweet potato)</span><span class="mn-price">600</span></li><li class="mn-row"><span class="mn-name">Mulled wine</span><span class="mn-price">800</span></li><li class="mn-row"><span class="mn-name">Wine, bottle (red / white)</span><span class="mn-price">4,000 each</span></li></ul><p class="mn-h">EGGPLANT SUPPORTER MENU</p><ul class="mn-list"><li class="mn-row"><span class="mn-name">Draft beer, highballs, cocktails, etc.</span><span class="mn-price">1,000〜</span><span class="mn-sub">Slightly higher 'supporter' prices. The difference goes towards equipment and keeping the bar running</span></li></ul></div>
+</div>
+<p style="margin: 0; font-size: 13.5px; color: #5F5851">All prices in yen, tax included. Ask our staff about other cocktails.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="menu.pdf" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">Full menu in Japanese (PDF) <span aria-hidden="true">→</span></a><a href="menu-en.pdf" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">Full menu in English (PDF) <span aria-hidden="true">→</span></a></div>
+</div>
+</section>
+
+<section id="rental" style="max-width: 1200px; margin: 0 auto; padding: 200px 24px 0; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">04</p>
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 26px; letter-spacing: 0.2em">Rental</h2>
+</div>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px; align-items: flex-start">
+<p style="margin: 0; font-size: 15px">Live shows, theatre, exhibitions, workshops.<br>First-time organisers are welcome too. 16–25 seats.</p>
+<a href="rental-en.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; background: #4A2C47; color: #F5F1EA; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">See rates & details <span aria-hidden="true">→</span></a>
+<a href="mailto:eplant.2026@gmail.com?subject=%E4%BC%9A%E5%A0%B4%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87" style="display: inline-flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 32px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 14px; letter-spacing: 0.16em">Ask about renting (email) <span aria-hidden="true">→</span></a>
+<p style="margin: 0; font-size: 13.5px; color: #5F5851"><span class="ig-line"><a href="https://www.instagram.com/eggplant_2026/" target="_blank" rel="noopener" style="color: #4A2C47">Instagram (@eggplant_2026) DMs</a> are welcome too.</span></p>
+<img loading="lazy" class="stage-img" src="images/stage.jpg" alt="Tables and chairs under a spotlight before the show" style="width: 100%; max-width: 420px; aspect-ratio: 3 / 4; object-fit: cover; display: block; margin-top: 24px">
+</div>
+</section>
+
+<section id="access" class="access" style="max-width: 1200px; margin: 0 auto; padding: 200px 24px 160px; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 0 1 260px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 0.4em; color: #5F5851">05</p>
+<h2 style="margin: 0; font-family: 'Shippori Mincho', serif; color: #4A2C47; font-weight: 400; font-size: 26px; letter-spacing: 0.2em">Access</h2>
+</div>
+<dl style="flex: 999 1 480px; min-width: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 48px; font-size: 15px">
+<div><dt style="font-size: 13.5px; color: #5F5851; letter-spacing: 0.2em">Address</dt><dd style="margin: 4px 0 0">〒650-0011<br>2-1-4 Shimoyamatedori, Chuo-ku, Kobe<br>KW Building B1F<br><a href="https://maps.app.goo.gl/THhCpQaAHoT1FoGG9" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; margin-top: 14px; padding: 0 24px; border: 1px solid #2E2B28; border-radius: 999px; text-decoration: none; font-size: 13.5px; letter-spacing: 0.14em">Open in Google Maps <span aria-hidden="true">→</span></a></dd></div>
+<div><dt style="font-size: 13.5px; color: #5F5851; letter-spacing: 0.2em">Hours</dt><dd style="margin: 4px 0 0">Café & bar 19:00–23:00<br>Closed days are posted on our monthly calendar<br>and on Instagram</dd></div>
+<div><dt style="font-size: 13.5px; color: #5F5851; letter-spacing: 0.2em">SNS</dt><dd style="margin: 4px 0 0"><a href="https://www.instagram.com/eggplant_2026/">Instagram</a>　<a href="https://www.threads.com/@eggplant_2026">Threads</a><br>@eggplant_2026</dd></div>
+
+</dl>
+</section>
+
+<footer style="background: #2E2B28; color: #EDE6DA; padding: 48px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'Cormorant Garamond', serif; font-size: 13.5px; letter-spacing: 0.32em">
+<span>DRAMATIC ART BAR EGGPLANT</span>
+<span style="display: flex; gap: 24px"><a href="https://www.instagram.com/eggplant_2026/" style="color: #EDE6DA; text-decoration: none">Instagram</a><a href="https://www.threads.com/@eggplant_2026" style="color: #EDE6DA; text-decoration: none">Threads</a></span>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  // ロゴ：押すともう一度回る
+  var btn = document.getElementById("logo");
+  var spin = document.getElementById("logo-spin");
+  if (btn && spin) {
+    btn.addEventListener("click", function () {
+      spin.className = spin.className === "spinA" ? "spinB" : "spinA";
+    });
+  }
+
+  // 日本時間の今日
+  var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+  var get = function (t) { return parts.filter(function (p) { return p.type === t; })[0].value; };
+  var today = get("year") + "-" + get("month") + "-" + get("day");
+
+  // 終わったイベントを隠す
+  document.querySelectorAll("[data-date]").forEach(function (el) {
+    if (el.getAttribute("data-date") < today) el.hidden = true;
+  });
+
+  // 今日の表示（毎月ここを更新します）
+  var events = {
+    "2026-12-11": "Gak's BIRTHDAY PARTY NIGHT! (doors 19:00)",
+    "2026-12-12": "Digital Detox × Takoyaki Party (from 19:00)",
+    "2026-12-17": "OPEN SERIFU",
+    "2026-12-18": "HO HO HO! HAPPY X'mas LIVE (doors 19:00)",
+    "2026-12-19": "SANTA SATAN (kamishibai)",
+    "2026-12-20": "Play: GIFT (15:00 / 17:00 / 19:00)",
+    "2026-12-24": "Gak & Andy CHRISTMAS EVE LIVE",
+    "2026-12-25": "Rin – live music",
+    "2026-12-26": "Sakuto – live music",
+    "2026-12-27": "EGGPLANT KABUKI NIGHT vol.1",
+    "2026-12-31": "Kengo Adachi – live music"
+  };
+  var closed = ["2026-12-07", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-22", "2026-12-28"];
+  var knownMonths = ["2026-12"];
+
+  var wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][new Date(Date.UTC(+get("year"), +get("month") - 1, +get("day"))).getUTCDay()];
+  var dateEl = document.getElementById("today-date");
+  var textEl = document.getElementById("today-text");
+  if (dateEl) dateEl.textContent = wd + ", " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+get("month") - 1] + " " + (+get("day"));
+  if (textEl && knownMonths.indexOf(today.slice(0, 7)) >= 0) {
+    if (events[today]) textEl.textContent = events[today];
+    else if (closed.indexOf(today) >= 0) textEl.textContent = "Closed today";
+    else textEl.textContent = "Open 19:00–23:00";
+  }
+})();
+</script>
+</body>
+</html>
